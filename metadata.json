@@ -1,0 +1,6 @@
+{
+  "name": "Pirated69 Player",
+  "description": "An online video player resembling MX Player, featuring gesture-based volume and brightness controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
